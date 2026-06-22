@@ -1,0 +1,23 @@
+version: v2
+clean: true
+
+inputs:
+  - directory: api/proto
+    paths:
+      - api/proto/REPLACE_ME
+
+managed:
+  enabled: true
+  disable:
+    - path: google
+
+  override:
+    - file_option: go_package_prefix
+      value: REPLACE_ME
+
+plugins:
+  - local: ["go", "tool", "protoc-gen-go"]
+    out: internal/generated/protobuf
+    opt:
+      - paths=source_relative
+      - default_api_level=API_OPAQUE

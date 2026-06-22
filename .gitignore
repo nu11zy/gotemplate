@@ -1,0 +1,11 @@
+/.vscode
+/.cursor
+/.idea
+/.agents
+AGENTS.md
+CONTEXT.md
+.DS_Store
+.envrc
+.env
+
+/bin
